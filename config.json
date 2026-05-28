@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "orderdarse",
+        "uuid": 21079170,
+        "checksum": "33tsop"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
